@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+server.py
+.DS_Store
