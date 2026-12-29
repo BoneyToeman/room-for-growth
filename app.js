@@ -157,9 +157,15 @@
   }
 
   function getTrackDuration() {
-    return audio && Number.isFinite(audio.duration) && audio.duration > 0
-      ? audio.duration
-      : DEFAULT_DURATION;
+    if (
+      audio &&
+      Number.isFinite(audio.duration) &&
+      audio.duration > 0 &&
+      Math.abs(audio.duration - DEFAULT_DURATION) <= 2
+    ) {
+      return audio.duration;
+    }
+    return DEFAULT_DURATION;
   }
 
   function updateWaveformProgress() {
