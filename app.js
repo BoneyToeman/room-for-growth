@@ -19,7 +19,7 @@
   ];
 
   const DEFAULT_DURATION = 236.74;
-  const STORAGE_KEY_PROFILE = "band_epk_profile_v4";
+  const STORAGE_KEY_PROFILE = "band_epk_profile_v5";
   const STORAGE_KEY_SIGNUPS = "band_epk_signups_v1";
 
   const defaultProfile = {
@@ -36,7 +36,7 @@
     instagramUrl: "",
     tiktokUrl: "",
     youtubeUrl: "",
-    bandcampUrl: "",
+    bandcampUrl: "https://roomforgrowth.bandcamp.com/track/more-than-this",
     spotifyUrl: "",
     appleUrl: ""
   };
