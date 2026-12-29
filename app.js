@@ -94,7 +94,7 @@
         profile.bandName && profile.bandName !== "YOUR BAND NAME"
           ? profile.bandName
           : "Room for Growth";
-      pitchEl.textContent = `For fans of ${profile.ffo}: ${artistLabel}'s debut single "More Than This" pairs 184 BPM pop-punk drive with raw garage-rock punch and conversational hooks, building to an anthemic 2:48 final chorus climax.`;
+      pitchEl.textContent = `For fans of ${profile.ffo}: ${artistLabel}'s debut single "More Than This" pairs 184 BPM pop-punk drive with raw garage-rock punch and conversational hooks, building to an anthemic 2:32 final chorus climax.`;
     }
 
     // Bind social/platform links
